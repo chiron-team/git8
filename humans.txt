@@ -1,0 +1,15 @@
+/* TEAM */
+Project: TEst
+Site: https://yoursite.com
+Standards: HTML5, CSS3, JavaScript (ES6+)
+Components: Semantic HTML, Custom CSS, Vanilla JavaScript
+Software: VS Code, Git
+
+/* SITE */
+Last update: 2024/01/01
+Language: English
+Doctype: HTML5
+IDE: VS Code, Sublime Text, Any modern editor
+
+/* THANKS */
+Thank you to all contributors and the open-source community!

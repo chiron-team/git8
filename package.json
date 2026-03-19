@@ -1,0 +1,36 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "A modern HTML project with best practices",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "validate:html": "htmlhint '*.html'",
+    "validate:css": "stylelint 'css/**/*.css'",
+    "lint:js": "eslint 'js/**/*.js'",
+    "format": "prettier --write '**/*.{html,css,js,json,md}'",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "boilerplate",
+    "template",
+    "frontend"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "htmlhint": "^1.1.4",
+    "prettier": "^3.0.0",
+    "stylelint": "^15.0.0",
+    "stylelint-config-standard": "^34.0.0"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "> 1%",
+    "not dead"
+  ]
+}

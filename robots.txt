@@ -1,0 +1,15 @@
+# robots.txt for TEst
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Disallow admin or private areas (if you add them later)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Sitemap location
+Sitemap: https://yoursite.com/sitemap.xml
+
+# Crawl delay (optional - adjust as needed)
+# Crawl-delay: 10

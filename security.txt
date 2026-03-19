@@ -1,0 +1,8 @@
+# Security Policy
+
+Contact: security@yoursite.com
+Preferred-Languages: en
+Canonical: https://yoursite.com/.well-known/security.txt
+
+# If you discover any security issues, please report them responsibly
+# by emailing security@yoursite.com rather than using the issue tracker.
